@@ -18,6 +18,6 @@
 - [ ] The change is small and focused
 - [ ] Tests and docs are updated where needed
 - [ ] No secrets, tokens or personal data are included
-- [ ] I read [CONTRIBUTING.md](CONTRIBUTING.md)
+- [ ] I read [CONTRIBUTING.md](https://github.com/BeastAyyG/.github/blob/main/CONTRIBUTING.md)
 
 Closes #

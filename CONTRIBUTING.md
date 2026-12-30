@@ -6,7 +6,7 @@ Thanks for taking the time to help. Small fixes and big ideas are both welcome.
 
 - Search the existing issues and pull requests to avoid duplicates.
 - For anything large, open an issue first so we can agree on the approach.
-- Be kind. This project follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+- Be kind. This project follows the [Code of Conduct](https://github.com/BeastAyyG/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## Reporting bugs and suggesting features
 
@@ -16,7 +16,7 @@ Use the issue forms. A good bug report has:
 2. What happened instead.
 3. Steps to reproduce, plus your version and operating system.
 
-Security problems do not go in public issues. See [SECURITY.md](SECURITY.md).
+Security problems do not go in public issues. See [SECURITY.md](https://github.com/BeastAyyG/.github/blob/main/SECURITY.md).
 
 ## Sending a pull request
 

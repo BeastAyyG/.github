@@ -4,8 +4,7 @@
 
 Default community health files for every BeastAyyG repository.
 
-![Type](https://img.shields.io/badge/type-community%20health-blue?style=flat-square)
-![Forms](https://img.shields.io/badge/issue%20forms-bug%20%7C%20feature-informational?style=flat-square)
+![Type](https://img.shields.io/badge/type-community%20health-blue?style=flat-square) ![Forms](https://img.shields.io/badge/issue%20forms-bug%20%7C%20feature-informational?style=flat-square) ![License](https://img.shields.io/badge/license-not%20specified-lightgrey?style=flat-square)
 
 </div>
 
@@ -26,4 +25,8 @@ GitHub shows the files in this repository in any BeastAyyG repository that does 
 
 ## Contributing
 
-Suggestions are welcome. Open an issue or a pull request.
+Suggestions are welcome. Open an issue or a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+License: not yet specified.
